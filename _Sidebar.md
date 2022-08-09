@@ -6,7 +6,7 @@
 - [💡 Tech stack](https://github.com/green-kong/carrot_world/wiki/Tech-Stack)
 
 ## 📚 Rules
-- [📕 Coding-convention](https://github.com/green-kong/carrot_world/wiki/Coding-convention)
+- [📕 Coding-convention](https://github.com/yjleeinkr/lovebug_explorer/wiki/coding-convention)
 - [📒 Commit-convention](https://github.com/green-kong/carrot_world/wiki/Commit-convention)
 - [📘 PR-convention](https://github.com/green-kong/carrot_world/wiki/PR-convention)
 
